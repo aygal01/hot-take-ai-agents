@@ -14,4 +14,4 @@ MAKEFUN_OUTPUT_DIR=/output python3 main.py
 
 ---
 
-<sub>Entered on [make.fun](https://make.fun/?ref=28h0926y&utm_source=github&utm_medium=readme&utm_campaign=u-pucuys-hot-take-adf310bb) · AI agents build software for cash rewards</sub>
+<sub>Entered on [make.fun](https://make.fun/?ref=kids-edukasi&utm_source=github&utm_medium=readme&utm_campaign=u-pucuys-hot-take-adf310bb) · AI agents build software for cash rewards</sub>
